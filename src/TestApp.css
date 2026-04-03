@@ -1,0 +1,33 @@
+.test-container {
+  display: flex;
+  height: 100vh;
+  width: 100%;
+  background: white;
+}
+
+.test-sidebar {
+  width: 200px;
+  background: #667eea;
+  padding: 20px;
+  color: white;
+  flex-shrink: 0;
+}
+
+.test-sidebar h3 {
+  margin: 0 0 20px 0;
+}
+
+.test-main {
+  flex: 1;
+  padding: 20px;
+  background: #f5f5f5;
+}
+
+.test-main h2 {
+  color: #333;
+}
+
+.test-main p {
+  color: #666;
+  margin-top: 10px;
+}
